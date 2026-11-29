@@ -19,3 +19,4 @@
 | [TestMigrate_UpToDate_OnlyEnsuresTables](../tests/migrate_test.go) | con el esquema al día solo se aseguran las tablas | TestMigrate_UpToDate_OnlyEnsuresTables |
 | [TestMigrate_NewField_AddsOnlyThatColumn](../tests/migrate_test.go) | un campo nuevo agrega solo esa columna | TestMigrate_NewField_AddsOnlyThatColumn |
 | [TestMigrate_IntrospectionFails_ReturnsErrorAndStops](../tests/migrate_test.go) | si falla la introspección, la migración devuelve el error y se detiene | TestMigrate_IntrospectionFails_ReturnsErrorAndStops |
+| [TestWriteMethods_PersistWhatTheyReturn](../tests/write_methods_test.go) | los métodos Go que escriben (importación, seed, migración) guardan con las reglas de la pantalla y lo guardado se lee | TestWriteMethods_PersistWhatTheyReturn |

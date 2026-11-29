@@ -23,19 +23,6 @@ func (m *Module) ListServiceSupplies(tenantId, serviceId string) ([]ServiceSuppl
 	return out, nil
 }
 
-// UpsertServiceSupply crea una línea de receta (sin id) o actualiza una. El servicio debe existir en el inquilino (ErrNotFound),
-// la cantidad debe ser > 0 (ErrQuantity) y un insumo aparece solo una vez por servicio (ErrSupplyLineExists).
-// Ejemplo: out, err := cat.UpsertServiceSupply(ServiceSupply{TenantId: "tenant", ServiceId: "s-1", ItemId: "item-1", Quantity: 2})
-func (m *Module) UpsertServiceSupply(s ServiceSupply) (ServiceSupply, error) {
-	return s, nil
-}
-
-// DeleteServiceSupply elimina una línea de la receta.
-// Ejemplo: err := cat.DeleteServiceSupply("tenant-1", "supply-1")
-func (m *Module) DeleteServiceSupply(tenantId, id string) error {
-	return nil
-}
-
 // ServiceRecipe es el lector que otros módulos declaran en una interfaz propia estrecha: los ids de ítem de insumo de la
 // receta de un servicio y la cantidad de cada uno, en el mismo índice. Un servicio desconocido o ajeno devuelve ErrNotFound;
 // un servicio sin receta devuelve dos slices vacíos.

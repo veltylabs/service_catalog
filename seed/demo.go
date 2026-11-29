@@ -8,14 +8,29 @@ import (
 	"webtyp.com/crud"
 	"webtyp.com/orm"
 	"webtyp.com/storage/mem"
+	"webtyp.com/unixid"
 	"webtyp.com/view"
 )
 
-func Demo() view.Demo {
-	db := orm.New(mem.New())
-	mod, _ := servicecatalog.New(db, servicecatalog.Deps{TenantID: "tenant-1"})
-	Load(mod, "tenant-1")
+const demoTenantID = "tenant-1"
 
+// Demo crea una demostración ejecutable del catálogo sobre una base en memoria con los datos semilla. Un error al armar
+// el módulo o al sembrar se devuelve: la demo nunca arranca a medias.
+//
+// Ejemplo: demo, err := seed.Demo()
+func Demo() (view.Demo, error) {
+	db := orm.New(mem.New())
+	ids, err := unixid.NewUnixID()
+	if err != nil {
+		return view.Demo{}, err
+	}
+	mod, err := servicecatalog.New(db, servicecatalog.Deps{TenantID: demoTenantID, IDs: ids})
+	if err != nil {
+		return view.Demo{}, err
+	}
+	if _, err := Load(mod, demoTenantID); err != nil {
+		return view.Demo{}, err
+	}
 	return view.Demo{
 		Label:      "Catálogo de Servicios",
 		Timezone:   "America/Santiago",
@@ -25,5 +40,5 @@ func Demo() view.Demo {
 		Screens: func(d view.BrowserDeps) []view.Screen {
 			return ui.Screens(d)
 		},
-	}
+	}, nil
 }

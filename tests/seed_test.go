@@ -34,4 +34,9 @@ func TestSeedLoad(t *testing.T) {
 	if len(data.Items) != 3 {
 		t.Errorf("expected 3 items, got %d", len(data.Items))
 	}
+	// Lo sembrado se lee de vuelta: Load no puede «crear» sin guardar.
+	stored, err := m.ListServices("tenant-1", &servicecatalog.Service{})
+	if err != nil || len(stored) != 3 {
+		t.Fatalf("expected 3 stored services, got %d (%v)", len(stored), err)
+	}
 }

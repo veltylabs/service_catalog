@@ -9,7 +9,10 @@ import (
 )
 
 func TestDemo_Valid(t *testing.T) {
-	d := seed.Demo()
+	d, err := seed.Demo()
+	if err != nil {
+		t.Fatalf("Demo: %v", err)
+	}
 	if err := d.Validate(); err != nil {
 		t.Fatalf("expected nil err, got %v", err)
 	}

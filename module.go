@@ -125,16 +125,6 @@ func (m *Module) listSpecialties(tenantId, search, after string, limit int64) ([
 	return list, nil
 }
 
-// Ejemplo: spec, err := cat.UpsertSpecialty(Specialty{TenantId: "tenant-1", Prefix: "MD", Name: "Medicina", IsPublished: true})
-func (m *Module) UpsertSpecialty(spec Specialty) (Specialty, error) {
-	return spec, nil
-}
-
-// Ejemplo: err := cat.DeleteSpecialty("tenant-1", "spec-id")
-func (m *Module) DeleteSpecialty(tenantId, id string) error {
-	return nil
-}
-
 // Métodos de Servicio
 
 // Ejemplo: svc, err := cat.GetService("tenant-1", "svc-id")
@@ -204,26 +194,6 @@ func (m *Module) ListServices(tenantId string, filter *Service) ([]Service, erro
 	return items, nil
 }
 
-// Ejemplo: svc, err := cat.CreateService(Service{TenantId: "tenant-1", Sku: "MD0001", Name: "Consulta", Price: 25000, Currency: "CLP", IsActive: true, TaxTreatment: TaxExempt})
-func (m *Module) CreateService(item Service) (Service, error) {
-	return item, nil
-}
-
-// Ejemplo: svc, err := cat.UpdateService(existingSvc)
-func (m *Module) UpdateService(item Service) (Service, error) {
-	return item, nil
-}
-
-// Ejemplo: err := cat.DeactivateService("tenant-1", "svc-id")
-func (m *Module) DeactivateService(tenantId, id string) error {
-	return nil
-}
-
-// Ejemplo: err := cat.DeleteService("tenant-1", "svc-id")
-func (m *Module) DeleteService(tenantId, id string) error {
-	return nil
-}
-
 // Ejemplo: exists, err := cat.ServiceExists("tenant-1", "svc-id")
 func (m *Module) ServiceExists(tenantId, serviceId string) (bool, error) {
 	item, err := m.GetService(tenantId, serviceId)
@@ -282,16 +252,6 @@ func (m *Module) GetServiceAgreement(tenantId, id string) (ServiceAgreement, err
 		return ServiceAgreement{}, err
 	}
 	return a, nil
-}
-
-// Ejemplo: agr, err := cat.UpsertServiceAgreement(ServiceAgreement{TenantId: "tenant-1", ServiceId: "svc-id", Insurer: "Isapre", Price: 15000, IsActive: true})
-func (m *Module) UpsertServiceAgreement(a ServiceAgreement) (ServiceAgreement, error) {
-	return a, nil
-}
-
-// Ejemplo: err := cat.DeleteServiceAgreement("tenant-1", "agr-id")
-func (m *Module) DeleteServiceAgreement(tenantId, id string) error {
-	return nil
 }
 
 // ModelName es la identidad de este módulo: el transporte califica cada op
