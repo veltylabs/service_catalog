@@ -6,7 +6,7 @@ replace github.com/veltylabs/service_catalog => ../
 
 require (
 	github.com/veltylabs/service_catalog v0.6.73
-	webtyp.com/apptest v0.0.5
+	webtyp.com/apptest v0.0.6
 	webtyp.com/widget v0.6.54
 )
 
