@@ -5,7 +5,7 @@ go 1.27.4
 replace github.com/veltylabs/service_catalog => ../
 
 require (
-	github.com/veltylabs/service_catalog v0.6.73
+	github.com/veltylabs/service_catalog v0.6.74
 	webtyp.com/apptest v0.0.6
 	webtyp.com/widget v0.6.54
 )
