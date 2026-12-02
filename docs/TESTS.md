@@ -24,12 +24,12 @@
 
 ## Historias de IA (nivel 1, sin modelo)
 
-Corren en la app que abre `SpecialtyModel` (`appkit.App.OpenToAgents`) y entrega `Given.AddColor`.
+Corren en la app que abre `SpecialtyModel` (`appkit.App.OpenToAgents`) y entrega `Given.AddColor`, `Given.SignInWithRole` y `Given.RoleThatCannotDelete`.
 
 | Historia | Dice | Estado |
 |---|---|---|
 | [IA-CATALOG-01](../stories/ia_catalog_01_change_color.go) | Un agente cambia el color de Pediatría a Esmeralda nombrando ambos | 🟡 se corre al integrar en la app |
 | [IA-CATALOG-02](../stories/ia_catalog_02_add_specialty.go) | Un agente agrega Kinesiología (KI) y aparece en la lista de Especialidades | 🟡 se corre al integrar en la app |
 | [IA-CATALOG-03](../stories/ia_catalog_03_delete_asks_first.go) | Borrar una especialidad pide confirmación a la persona antes | 🟡 se corre al integrar en la app |
-| IA-CATALOG-04 | Sin permiso, el agente recibe «sin permiso» en palabras claras | 🔴 falta un tipo de error «sin permiso» en `model` (hoy llega `rpc: 403 forbidden`) |
+| [IA-CATALOG-04](../stories/ia_catalog_04_without_permission.go) | Sin permiso para borrar, el agente responde «sin permiso» y no cambia nada | 🟡 se corre al integrar en la app |
 | [IA-CATALOG-05](../stories/ia_catalog_05_only_where_opened.go) | La pantalla de Servicios, que no está abierta a agentes, no les ofrece herramientas | 🟡 se corre al integrar en la app |

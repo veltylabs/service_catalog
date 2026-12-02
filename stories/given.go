@@ -24,6 +24,10 @@ type Given struct {
 	SignInAdmin        func(ses *apptest.Session)
 	// AddColor agrega un color con ese nombre a la paleta de la clínica, por su pantalla (las historias de IA nombran el color).
 	AddColor func(admin *apptest.Session, name string)
+	// SignInWithRole agrega a una persona con ese rol de la app y abre su sesión en una ventana propia.
+	SignInWithRole func(app *apptest.RunningApp, admin *apptest.Session, role string) *apptest.Session
+	// RoleThatCannotDelete es un rol de la app que trabaja con todos los registros pero no borra (model.WorksWithAllRecords).
+	RoleThatCannotDelete string
 }
 
 // All son las historias de usuario del catálogo de servicios (y sincronización en vivo de registros).
@@ -33,6 +37,7 @@ var All = apptest.Stories[Given]{
 	AgentChangesSpecialtyColor,
 	AgentAddsSpecialty,
 	AgentDeleteAsksFirst,
+	AgentWithoutPermissionSaysSo,
 	AgentToolsOnlyWhereOpened,
 }
 
