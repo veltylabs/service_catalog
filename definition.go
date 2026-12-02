@@ -27,6 +27,10 @@ var SpecialtyModel = model.Definition{
 	Name: "specialty",
 	Allow: model.Create | model.Read | model.Update | model.Delete,
 	Rules: model.Rules{Create: model.AddMyBusinessRule, Update: model.AddMyBusinessRule, Delete: model.AddMyBusinessRule, Read: model.HaveNoBusinessRule},
+	// Un agente de IA puede buscar, agregar, cambiar y borrar especialidades si la app las abre (appkit.App.OpenToAgents);
+	// borrar lo confirma la persona antes.
+	OfferedToAgents: model.Create | model.Read | model.Update | model.Delete,
+	AgentAsksFirst:  model.Delete,
 	Fields: model.Fields{
 		{Name: "id", Type: model.Text(), DB: &model.FieldDB{PK: true}, OmitEmpty: true, ServerOnly: true},
 		{Name: "tenant_id", Type: model.Text(), NotNull: true, ServerOnly: true},

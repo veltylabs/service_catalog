@@ -22,12 +22,18 @@ type Given struct {
 	OpenBooking        func(admin *apptest.Session)
 	PickSpecialtyChip  func(admin *apptest.Session, specialty string)
 	SignInAdmin        func(ses *apptest.Session)
+	// AddColor agrega un color con ese nombre a la paleta de la clínica, por su pantalla (las historias de IA nombran el color).
+	AddColor func(admin *apptest.Session, name string)
 }
 
 // All son las historias de usuario del catálogo de servicios (y sincronización en vivo de registros).
 var All = apptest.Stories[Given]{
 	CreateServiceAppearsInBooking,
 	LiveSyncAcrossSessions,
+	AgentChangesSpecialtyColor,
+	AgentAddsSpecialty,
+	AgentDeleteAsksFirst,
+	AgentToolsOnlyWhereOpened,
 }
 
 // AddSpecialty agrega una especialidad en «Especialidades» con su prefijo (2 letras) y su nombre, desde la sesión del

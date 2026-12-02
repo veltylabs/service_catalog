@@ -20,3 +20,16 @@
 | [TestMigrate_NewField_AddsOnlyThatColumn](../tests/migrate_test.go) | un campo nuevo agrega solo esa columna | TestMigrate_NewField_AddsOnlyThatColumn |
 | [TestMigrate_IntrospectionFails_ReturnsErrorAndStops](../tests/migrate_test.go) | si falla la introspección, la migración devuelve el error y se detiene | TestMigrate_IntrospectionFails_ReturnsErrorAndStops |
 | [TestWriteMethods_PersistWhatTheyReturn](../tests/write_methods_test.go) | los métodos Go que escriben (importación, seed, migración) guardan con las reglas de la pantalla y lo guardado se lee | TestWriteMethods_PersistWhatTheyReturn |
+| [TestSpecialty_OffersEveryActionToAgents](../tests/agent_tools_test.go) | especialidad ofrece sus 4 acciones a un agente; solo borrar pide confirmación; el color se nombra con la paleta | TestSpecialty_OffersEveryActionToAgents |
+
+## Historias de IA (nivel 1, sin modelo)
+
+Corren en la app que abre `SpecialtyModel` (`appkit.App.OpenToAgents`) y entrega `Given.AddColor`.
+
+| Historia | Dice | Estado |
+|---|---|---|
+| [IA-CATALOG-01](../stories/ia_catalog_01_change_color.go) | Un agente cambia el color de Pediatría a Esmeralda nombrando ambos | 🟡 se corre al integrar en la app |
+| [IA-CATALOG-02](../stories/ia_catalog_02_add_specialty.go) | Un agente agrega Kinesiología (KI) y aparece en la lista de Especialidades | 🟡 se corre al integrar en la app |
+| [IA-CATALOG-03](../stories/ia_catalog_03_delete_asks_first.go) | Borrar una especialidad pide confirmación a la persona antes | 🟡 se corre al integrar en la app |
+| IA-CATALOG-04 | Sin permiso, el agente recibe «sin permiso» en palabras claras | 🔴 falta un tipo de error «sin permiso» en `model` (hoy llega `rpc: 403 forbidden`) |
+| [IA-CATALOG-05](../stories/ia_catalog_05_only_where_opened.go) | La pantalla de Servicios, que no está abierta a agentes, no les ofrece herramientas | 🟡 se corre al integrar en la app |
