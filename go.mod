@@ -21,7 +21,7 @@ require (
 	webtyp.com/svg v0.3.45
 	webtyp.com/time v0.6.8
 	webtyp.com/unixid v0.3.4
-	webtyp.com/view v0.6.95
+	webtyp.com/view v0.6.106
 )
 
 require (
