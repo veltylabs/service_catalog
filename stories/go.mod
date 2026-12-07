@@ -59,7 +59,7 @@ require (
 	webtyp.com/modfind v0.0.11 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/orm v0.12.45 // indirect
-	webtyp.com/palette v0.0.2 // indirect
+	webtyp.com/palette v0.0.29 // indirect
 	webtyp.com/postgres v0.4.48 // indirect
 	webtyp.com/pwa v0.2.24 // indirect
 	webtyp.com/router v0.5.17 // indirect
