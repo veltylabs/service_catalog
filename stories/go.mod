@@ -8,7 +8,7 @@ require (
 	github.com/veltylabs/service_catalog v0.6.82
 	webtyp.com/apptest v0.0.10
 	webtyp.com/model v0.2.30
-	webtyp.com/widget v0.6.59
+	webtyp.com/widget v0.6.60
 )
 
 require (
