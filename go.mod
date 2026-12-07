@@ -28,7 +28,7 @@ require (
 	webtyp.com/color v0.1.6 // indirect
 	webtyp.com/context v0.0.23 // indirect
 	webtyp.com/country v0.0.2 // indirect
-	webtyp.com/dom v0.13.37 // indirect
+	webtyp.com/dom v0.13.38 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/files v0.0.4 // indirect
 	webtyp.com/filetype v0.1.3 // indirect
