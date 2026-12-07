@@ -3,7 +3,7 @@ package tests
 import (
 	"testing"
 	"webtyp.com/crud"
-	"webtyp.com/router/mock"
+	"webtyp.com/router/backend/mock"
 )
 
 func TestMount_MatchesDefinition(t *testing.T) {
