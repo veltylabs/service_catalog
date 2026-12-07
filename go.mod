@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	webtyp.com/agenttools v0.0.4
-	webtyp.com/crud v0.0.26
+	webtyp.com/crud v0.0.27
 	webtyp.com/ddl v0.0.62
 	webtyp.com/definitioncheck v0.0.11
 	webtyp.com/events v0.1.15
