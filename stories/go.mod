@@ -5,10 +5,10 @@ go 1.27.4
 replace github.com/veltylabs/service_catalog => ../
 
 require (
-	github.com/veltylabs/service_catalog v0.6.81
+	github.com/veltylabs/service_catalog v0.6.82
 	webtyp.com/apptest v0.0.10
 	webtyp.com/model v0.2.30
-	webtyp.com/widget v0.6.58
+	webtyp.com/widget v0.6.59
 )
 
 require (
@@ -36,7 +36,7 @@ require (
 	webtyp.com/deploy v0.2.120 // indirect
 	webtyp.com/devbrowser v0.6.41 // indirect
 	webtyp.com/device v0.1.3 // indirect
-	webtyp.com/dom v0.13.35 // indirect
+	webtyp.com/dom v0.13.36 // indirect
 	webtyp.com/env v0.1.5 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/events v0.1.17 // indirect
@@ -67,28 +67,10 @@ require (
 	webtyp.com/securityevent v0.0.2 // indirect
 	webtyp.com/sitec v0.2.124 // indirect
 	webtyp.com/storage v0.2.9 // indirect
-	webtyp.com/svg v0.3.45 // indirect
+	webtyp.com/svg v0.3.46 // indirect
 	webtyp.com/time v0.6.8 // indirect
 	webtyp.com/tinygo v1.0.2 // indirect
 	webtyp.com/unixid v0.3.4 // indirect
 	webtyp.com/view v0.6.113 // indirect
 	webtyp.com/webauthn v0.1.16 // indirect
 )
-
-replace webtyp.com/widgetstyle => ../../../../webtyp/widgetstyle
-
-replace webtyp.com/widget => ../../../../webtyp/widget
-
-replace webtyp.com/css => ../../../../webtyp/css
-
-replace webtyp.com/buildassets => ../../../../webtyp/buildassets
-
-replace webtyp.com/dom => ../../../../webtyp/dom
-
-replace webtyp.com/svg => ../../../../webtyp/svg
-
-replace webtyp.com/html => ../../../../webtyp/html
-
-replace webtyp.com/fetch => ../../../../webtyp/fetch
-
-replace webtyp.com/time => ../../../../webtyp/time
