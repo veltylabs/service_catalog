@@ -16,9 +16,7 @@
 | [TestServiceRecipe_LinesInOrder](../tests/recipe_test.go) | lines in order | TestServiceRecipe_LinesInOrder |
 | [TestServiceRecipe_Rules](../tests/recipe_test.go) | recipe rules | TestServiceRecipe_Rules |
 | [TestSeedLoad](../tests/seed_test.go) | seed load | TestSeedLoad |
-| [TestMigrate_UpToDate_OnlyEnsuresTables](../tests/migrate_test.go) | con el esquema al día solo se aseguran las tablas | TestMigrate_UpToDate_OnlyEnsuresTables |
-| [TestMigrate_NewField_AddsOnlyThatColumn](../tests/migrate_test.go) | un campo nuevo agrega solo esa columna | TestMigrate_NewField_AddsOnlyThatColumn |
-| [TestMigrate_IntrospectionFails_ReturnsErrorAndStops](../tests/migrate_test.go) | si falla la introspección, la migración devuelve el error y se detiene | TestMigrate_IntrospectionFails_ReturnsErrorAndStops |
+| [TestMigrate_CreatesTablesInForeignKeyOrder](../tests/migrate_test.go) | Migrate crea las tablas de este repo en orden de clave foránea | TestMigrate_CreatesTablesInForeignKeyOrder |
 | [TestWriteMethods_PersistWhatTheyReturn](../tests/write_methods_test.go) | los métodos Go que escriben (importación, seed, migración) guardan con las reglas de la pantalla y lo guardado se lee | TestWriteMethods_PersistWhatTheyReturn |
 | [TestSpecialty_OffersEveryActionToAgents](../tests/agent_tools_test.go) | especialidad ofrece sus 4 acciones a un agente; solo borrar pide confirmación; el color se nombra con la paleta | TestSpecialty_OffersEveryActionToAgents |
 
