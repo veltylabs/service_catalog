@@ -7,16 +7,14 @@ require (
 	webtyp.com/crud v0.0.26
 	webtyp.com/ddl v0.0.62
 	webtyp.com/definitioncheck v0.0.11
-	webtyp.com/dom v0.13.35
 	webtyp.com/events v0.1.15
 	webtyp.com/fmt v1.0.5
-	webtyp.com/html v0.0.36
 	webtyp.com/input v0.2.9
 	webtyp.com/lang v0.1.24
 	webtyp.com/model v0.2.30
 	webtyp.com/orm v0.12.45
 	webtyp.com/palette v0.0.2
-	webtyp.com/router v0.5.13
+	webtyp.com/router v0.5.16
 	webtyp.com/storage v0.2.9
 	webtyp.com/svg v0.3.45
 	webtyp.com/time v0.6.8
@@ -30,6 +28,7 @@ require (
 	webtyp.com/color v0.1.6 // indirect
 	webtyp.com/context v0.0.23 // indirect
 	webtyp.com/country v0.0.2 // indirect
+	webtyp.com/dom v0.13.35 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/files v0.0.4 // indirect
 	webtyp.com/filetype v0.1.3 // indirect
