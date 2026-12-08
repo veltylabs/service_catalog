@@ -9,7 +9,7 @@ require (
 	webtyp.com/definitioncheck v0.0.14
 	webtyp.com/events v0.1.17
 	webtyp.com/fmt v1.0.5
-	webtyp.com/input v0.2.9
+	webtyp.com/input v0.2.15
 	webtyp.com/lang v0.1.25
 	webtyp.com/model v0.2.32
 	webtyp.com/orm v0.12.45
