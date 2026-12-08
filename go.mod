@@ -6,7 +6,7 @@ require (
 	webtyp.com/agenttools v0.0.4
 	webtyp.com/crud v0.0.34
 	webtyp.com/ddl v0.0.62
-	webtyp.com/definitioncheck v0.0.11
+	webtyp.com/definitioncheck v0.0.14
 	webtyp.com/events v0.1.17
 	webtyp.com/fmt v1.0.5
 	webtyp.com/input v0.2.9
