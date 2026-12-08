@@ -36,7 +36,7 @@ require (
 	webtyp.com/deploy v0.2.120 // indirect
 	webtyp.com/devbrowser v0.6.42 // indirect
 	webtyp.com/device v0.1.3 // indirect
-	webtyp.com/dom v0.13.38 // indirect
+	webtyp.com/dom v0.13.39 // indirect
 	webtyp.com/env v0.1.5 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/events v0.1.17 // indirect
